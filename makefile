@@ -18,7 +18,7 @@ migrate:
 # Откат миграций
 migrate-down:
 	docker-compose exec db $(MIGRATE) down
-	
+#test
 # для удобства добавим команду run, которая будет запускать наше приложение
 run:
 	go run cmd/app/main.go
